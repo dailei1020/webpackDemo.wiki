@@ -7,3 +7,4 @@
 2. 创建目录如：webpackDemo
 3. 执行npm init -y
 4. 执行npm i -D webpack
+5. lodash保存为项目依赖，执行：npm i lodash -S
